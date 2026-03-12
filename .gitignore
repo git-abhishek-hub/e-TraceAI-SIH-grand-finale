@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# Cache
+cache/
+output/
+
+# Virtual env
+env/
+venv/
+.venv/
+
+# OS crap
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Ignore reference databases
+reference_db/
+data/combined_reference.fasta
+
+# Ignore large data
+*.sqlite3
+*.btd
+*.pal
+*.nal
+*.nhr
+*.nin
+*.nsq
+
+# Ignore output + cache
+output/
+cache/
+
+blast+/
+reference_db/
+*.sqlite3
+*.btd
+*.nhr
+*.nin
+*.nsq
